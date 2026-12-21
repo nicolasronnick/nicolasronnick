@@ -6,26 +6,22 @@ Me chamo Nícolas Ronnick, sou natural de Cajazeiras, Paraíba, e atualmente sou
 
 Sou apaixonado por tecnologia e desenvolvimento de software, sempre buscando aprender novas ferramentas, aprimorar minhas habilidades e transformar ideias em soluções. Tenho um interesse especial pelo desenvolvimento Full-Stack, principalmente na criação de sistemas e aplicações.
 
-### 🤖 Linguagens e Tecnologias
-<img align="left" alt="HTML" title="HTML" width="30px"
-style="margin-right: 10px;"
-src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg" />
+🤖 Linguagens e Tecnologias
 
-<img align="left" alt="CSS" title="CSS" width="30px"
-style="margin-right: 10px;"
-src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css/css-original.svg" />
+<div align="center">   
+          <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg" height="40" alt="html5 logo" />   <img width="12" />   
+          <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css/css-original.svg" height="40" alt="css logo" />   <img width="12" />   
+          <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" height="40" alt="javascript logo" />   
+          <img width="12" />   
+          <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/java/java-original.svg" height="40" alt="java logo" />   
+          <img width="12" />   
+          <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/18/C_Programming_Language.svg/960px-C_Programming_Language.svg.png" height="50" alt="c logo" />   
+          <img width="12" />   
+          <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" height="40" alt="git logo" />   <img width="12" />  
+          <img src="https://cdn.simpleicons.org/github/FFFFFF" height="40" alt="github logo" />   <img width="12" />   
+          <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vscode/vscode-original.svg" height="40" alt="vscode logo" />   
+          <img width="12" />   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/intellij/intellij-original.svg" height="40" alt="intellij logo" /> </div>
 
-<img align="left" alt="JavaScript" title="JavaScript" width="30px"
-style="margin-right: 10px;"
-src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" />
-
-
-<img align="left" alt="Java" title="Java" width="30px"
-style="margin-right: 10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/java/java-original.svg" />
-          
-
-<img align="left" alt="Git" title="Git" width="30px"
-style="margin-right: 10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" />
 
 <br/>
 <br/>
